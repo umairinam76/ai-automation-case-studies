@@ -4,6 +4,8 @@ Public case studies for OpenAI API development, AI automation, AI agents, FastAP
 
 Muhammad Umair is an OpenAI API Developer and AI Automation Developer available on Upwork: https://www.upwork.com/freelancers/~01d25155cf2184ac9c
 
+Backlink and testimonial kit: https://github.com/umairinam76/ai-automation-case-studies/blob/main/BACKLINK-TESTIMONIAL-KIT.md
+
 ## Target expertise
 
 OpenAI API Developer | AI Automation Developer | AI Agent Developer | FastAPI AI Developer | n8n Automation Developer | Zapier Automation | Make.com Automation | SaaS CRM Automation | ChatGPT API Integration | Claude API Integration | Workflow Automation | API Integration
