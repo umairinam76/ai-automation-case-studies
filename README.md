@@ -2,7 +2,7 @@
 
 I build phone agents and the software that books appointments, updates contacts and routes follow-up work. I’m the founder and lead engineer of ReachFlyAI.
 
-[Hire Muhammad U. on Upwork](https://www.upwork.com/freelancers/~01d25155cf2184ac9c) · [Connect with Umair Inam on LinkedIn](https://www.linkedin.com/in/umair-inam-b1a064158/)
+[Voice AI portfolio](https://umair-voice-ai.umairinam76.chatgpt.site/) · [Hire Muhammad U. on Upwork](https://www.upwork.com/freelancers/~01d25155cf2184ac9c) · [Connect with Umair Inam on LinkedIn](https://www.linkedin.com/in/umair-inam-b1a064158/)
 
 ## [AI receptionist, appointment booking and CRM follow-up](./voice-ai-booking.md)
 
