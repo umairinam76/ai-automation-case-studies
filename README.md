@@ -1,16 +1,18 @@
-# AI Automation Case Studies - Muhammad Umair
+# Voice AI and automation case studies | Muhammad Umair
 
-Public case studies for OpenAI API development, AI automation, AI agents, FastAPI backends, n8n workflows, Zapier automation, SaaS CRM dashboards, and API integrations.
+I build phone agents and the software that books appointments, updates contacts and routes follow-up work. I’m the founder and lead engineer of ReachFlyAI.
 
-Muhammad Umair is an OpenAI API Developer and AI Automation Developer available on Upwork: https://www.upwork.com/freelancers/~01d25155cf2184ac9c
+[Hire Muhammad U. on Upwork](https://www.upwork.com/freelancers/~01d25155cf2184ac9c) · [Connect with Umair Inam on LinkedIn](https://www.linkedin.com/in/umair-inam-b1a064158/)
 
-Backlink and testimonial kit: https://github.com/umairinam76/ai-automation-case-studies/blob/main/BACKLINK-TESTIMONIAL-KIT.md
+## [AI receptionist, appointment booking and CRM follow-up](./voice-ai-booking.md)
 
-## Target expertise
+ReachFlyAI has handled approximately 5,000 calls. The case study covers the production system and gives four practical tests for changed appointments, timeouts, human transfers and duplicate CRM events.
 
-OpenAI API Developer | AI Automation Developer | AI Agent Developer | FastAPI AI Developer | n8n Automation Developer | Zapier Automation | Make.com Automation | SaaS CRM Automation | ChatGPT API Integration | Claude API Integration | Workflow Automation | API Integration
+For a hands-on example, [BookVoice AI](https://github.com/umairinam76/bookvoice-ai-agentplace) is a separate voice booking simulation. Its [performance report](https://github.com/umairinam76/bookvoice-ai-agentplace/blob/main/docs/performance-report.md) compares streaming and buffered audio delivery using six paired measurements.
 
-## Case Study 1: ReachFly.Ai - AI Outreach CRM and OpenAI Automation
+## More automation projects
+
+## Case Study 1: ReachFlyAI - AI Outreach CRM and OpenAI Automation
 
 ### Client problem
 
@@ -18,7 +20,7 @@ Sales and outreach teams often lose time moving leads between spreadsheets, CRMs
 
 ### Solution built
 
-ReachFly.Ai was built as an AI outreach CRM with lead sheet imports, dynamic field mapping, AI-personalized message generation, sender email setup, inbox syncing, campaign pipelines, analytics, and user-specific workspace data.
+ReachFlyAI was built as an AI outreach CRM with lead sheet imports, dynamic field mapping, AI-personalized message generation, sender email setup, inbox syncing, campaign pipelines, analytics, and user-specific workspace data.
 
 ### Technical value
 
@@ -91,8 +93,6 @@ The result is a production-ready internal tool or SaaS dashboard that centralize
 - Custom API and webhook integration
 - AI workflow automation for sales, support, operations, and internal tools
 
-## Hire Muhammad Umair
+## Discuss a project
 
-Upwork profile: https://www.upwork.com/freelancers/~01d25155cf2184ac9c
-
-GitHub profile: https://github.com/umairinam76
+[Hire Muhammad U. on Upwork](https://www.upwork.com/freelancers/~01d25155cf2184ac9c) · [Connect with Umair Inam on LinkedIn](https://www.linkedin.com/in/umair-inam-b1a064158/)
