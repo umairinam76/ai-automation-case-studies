@@ -18,6 +18,10 @@ A detailed engineering case study separating production workflow design from the
 - [Post Quantum Security roadmap](https://github.com/umairinam76/Post-Quantum-Security)
 - [Project portfolio and client stories](https://umair-portfolio-brown-one.vercel.app/case-studies)
 
+## [WhileYouWait — customer-facing healthcare SaaS integration](./whileyouwait-healthcare-saas.md)
+
+Client story about the frontend and Yodeck integration for clinic waiting-room screens, with Sandy Wilkinson's public video testimonial and a clearly labeled acceptance checklist for similar work.
+
 ## More automation projects
 
 ## Case Study 1: ReachFlyAI - AI Outreach CRM and OpenAI Automation
