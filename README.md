@@ -4,6 +4,41 @@ I build phone agents and the software that books appointments, updates contacts 
 
 [Professional portfolio](https://umair-portfolio-brown-one.vercel.app/) · [Voice AI portfolio](https://umair-voice-ai.umairinam76.chatgpt.site/) · [Hire Muhammad U. on Upwork](https://www.upwork.com/freelancers/~01d25155cf2184ac9c) · [Connect with Umair Inam on LinkedIn](https://www.linkedin.com/in/umair-inam-b1a064158/)
 
+## Run the voice AI examples locally
+
+Both Python files are MIT licensed and run offline with Python 3.10+ and the standard library. Download either file or run these commands from the repository root.
+
+```sh
+python3 examples/voice_crm.py
+python3 examples/audio_benchmark.py
+```
+
+- [Voice call to CRM](examples/voice_crm.py) uses SQLite to model a verified upstream result. Four tests cover separate tenants, duplicate and late deliveries, conflicting receipts and missing confirmation IDs. A pending request goes to a front desk, shift lead or listing agent. Use a stable request ID across retries and a separate ID for each delivery. A production adapter must authenticate the sender, derive the tenant from trusted configuration and reconcile remote writes. This demo does not place calls or write to a live CRM.
+- [Audio benchmark](examples/audio_benchmark.py) replays six timing pairs from the [BookVoice CSV](https://github.com/umairinam76/bookvoice-ai-agentplace/blob/main/docs/tts-streaming-benchmark.csv). The median saving from rounded timestamps was 783.5 ms. The 82.3% reduction compares mean audio readiness times, excluding speaker playback. A separate synthetic test compares preserving partial frames with discarding them. Run it with an optional CSV path to check another capture in the same format.
+
+### Sample offline output
+
+```text
+Paired responses: 6
+First sample vs full body (mean ms): 216 1222.5
+Readiness reduction (%): 82.3
+Median paired saving (ms): 783.5
+Range of paired savings (ms): 533 1715
+chunk_bytes,naive_bytes_lost,carry_bytes_lost
+80,80000,0
+160,0,0
+257,30240,0
+410,17600,0
+1024,5120,0
+```
+
+### Test a workflow before going live
+
+- [AI receptionist for clinics with after-hours calls](https://umair-portfolio-brown-one.vercel.app/blog/clinic-ai-receptionist?utm_source=github&utm_medium=referral&utm_campaign=examples)
+- [Restaurant voice AI for phone orders and POS handoff](https://umair-portfolio-brown-one.vercel.app/blog/restaurant-voice-ordering?utm_source=github&utm_medium=referral&utm_campaign=examples)
+- [Real estate voice AI for viewings and CRM routing](https://umair-portfolio-brown-one.vercel.app/blog/real-estate-voice-ai?utm_source=github&utm_medium=referral&utm_campaign=examples)
+- [Voice AI benchmark for first audio and frame loss](https://umair-portfolio-brown-one.vercel.app/blog/voice-ai-audio-benchmark?utm_source=github&utm_medium=referral&utm_campaign=examples)
+
 ## [AI receptionist, appointment booking and CRM follow-up](./voice-ai-booking.md)
 
 ReachFlyAI has handled approximately 5,000 calls. The case study covers the production system and gives four practical tests for changed appointments, timeouts, human transfers and duplicate CRM events.
