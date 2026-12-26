@@ -2,13 +2,21 @@
 
 I build phone agents and the software that books appointments, updates contacts and routes follow-up work. I’m the founder and lead engineer of ReachFlyAI.
 
-[Voice AI portfolio](https://umair-voice-ai.umairinam76.chatgpt.site/) · [Hire Muhammad U. on Upwork](https://www.upwork.com/freelancers/~01d25155cf2184ac9c) · [Connect with Umair Inam on LinkedIn](https://www.linkedin.com/in/umair-inam-b1a064158/)
+[Professional portfolio](https://umair-portfolio-brown-one.vercel.app/) · [Voice AI portfolio](https://umair-voice-ai.umairinam76.chatgpt.site/) · [Hire Muhammad U. on Upwork](https://www.upwork.com/freelancers/~01d25155cf2184ac9c) · [Connect with Umair Inam on LinkedIn](https://www.linkedin.com/in/umair-inam-b1a064158/)
 
 ## [AI receptionist, appointment booking and CRM follow-up](./voice-ai-booking.md)
 
 ReachFlyAI has handled approximately 5,000 calls. The case study covers the production system and gives four practical tests for changed appointments, timeouts, human transfers and duplicate CRM events.
 
 For a hands-on example, [BookVoice AI](https://github.com/umairinam76/bookvoice-ai-agentplace) is a separate voice booking simulation. Its [performance report](https://github.com/umairinam76/bookvoice-ai-agentplace/blob/main/docs/performance-report.md) compares streaming and buffered audio delivery using six paired measurements.
+
+## [Forward deployed voice AI: deciding what to optimize](./forward-deployed-voice-ai.md)
+
+A detailed engineering case study separating production workflow design from the reproducible BookVoice demo benchmark: audio readiness, a rejected MCP transport optimization, acceptance criteria and limitations.
+
+- [Forward Deployed Engineer roadmap](https://github.com/umairinam76/Forward-Deployed-Engineer)
+- [Post Quantum Security roadmap](https://github.com/umairinam76/Post-Quantum-Security)
+- [Project portfolio and client stories](https://umair-portfolio-brown-one.vercel.app/case-studies)
 
 ## More automation projects
 
