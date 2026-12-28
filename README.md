@@ -2,7 +2,30 @@
 
 I build phone agents and the software that books appointments, updates contacts and routes follow-up work. I’m the founder and lead engineer of ReachFlyAI.
 
-[Professional portfolio](https://umair-portfolio-brown-one.vercel.app/) · [Voice AI portfolio](https://umair-voice-ai.umairinam76.chatgpt.site/) · [Hire Muhammad U. on Upwork](https://www.upwork.com/freelancers/~01d25155cf2184ac9c) · [Connect with Umair Inam on LinkedIn](https://www.linkedin.com/in/umair-inam-b1a064158/)
+[Book a 30-minute consultation](https://calendly.com/umairinam76/30min) · [Professional portfolio](https://umair-portfolio-brown-one.vercel.app/) · [Voice AI portfolio](https://umair-voice-ai.umairinam76.chatgpt.site/) · [Hire Muhammad U. on Upwork](https://www.upwork.com/freelancers/~01d25155cf2184ac9c) · [Connect with Umair Inam on LinkedIn](https://www.linkedin.com/in/umair-inam-b1a064158/)
+
+## What clients hired me to build
+
+These excerpts come from separate [Upwork contracts](https://www.upwork.com/freelancers/~01d25155cf2184ac9c). The demonstrations below use synthetic data and contain no client code.
+
+**Sales workflows · n8n and APIs · March 2026 · 5/5**
+
+> Muhammad did a great job building our AI-powered sales automation system using n8n and API integrations.
+
+**Multi-clinic screen management · May–June 2026 · 5/5**
+
+> I have been working with Muhammad Umair to develop the front end of my WhileYouWait platform, which integrates with Yodeck, and I couldn't be happier with the experience.
+
+[WhileYouWait project and video review](https://umair-portfolio-brown-one.vercel.app/reviews/whileyouwait)
+
+**Restaurant orders and incoming calls · February 2026 · 5/5**
+
+> Muhammad did an excellent job on our automation project. He completed the work on time and delivered exactly what we needed.
+
+## Two booking failures you can reproduce
+
+1. **The call drops after the booking succeeds.** [Replay the receipt with Python and SQLite](https://github.com/umairinam76/ai-receptionist-starter/blob/main/lost-booking-reply.md) and verify the pending CRM update survives an outage.
+2. **A webhook arrives more than once.** [Import the n8n workflow](https://github.com/umairinam76/elevenlabs-telnyx-voice-agent) and repeat a synthetic booking request 50 times. The local rehearsal ended with one reservation and one CRM visit. The guide also covers connecting ElevenLabs and Telnyx.
 
 ## Run the voice AI examples locally
 
